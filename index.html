@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flappy Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- overlays -->
+    <div id="uiTop">
+      <div id="score">Score: 0</div>
+      <div id="highScore">High: 0</div>
+    </div>
+
+    <div id="startOverlay">
+      <h1>Flaphy Bied</h1>
+      <p>Click / Tap / Press Space to flap</p>
+      <button id="startBtn">Start Game</button>
+      <small>Game requests fullscreen on start.</small>
+    </div>
+  </div>
+
+ 
+  <video id="birdVideo" src="assets/bird.mp4" muted playsinline style="display:none"></video>
+
+  <audio id="bgTrack" src="assets/fulltrack.mp3" loop></audio>
+  <audio id="sfxEnd1" src="assets/ending1.mp3"></audio>
+  <audio id="sfxEnd2" src="assets/ending2.mp3"></audio>
+  <audio id="sfxMid1" src="assets/mid1.mp3"></audio>
+  <audio id="sfxMid2" src="assets/mid2.mp3"></audio>
+  <audio id="sfxMid3" src="assets/mid3.mp3"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
